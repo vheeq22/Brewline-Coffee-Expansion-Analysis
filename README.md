@@ -144,7 +144,7 @@ These recommendations are exploratory and should be supported by further market 
 ## Repository Contents
 
 - `Schemas.sql` – SQL database and table schema.
-- `Answers.sql` – SQL queries used for the analysis.
+- `Brewline_Coffee_Analysis.sql` – SQL queries used for the analysis.
 - `city.csv` – City dataset.
 - `customers.csv` – Customer dataset.
 - `products.csv` – Product dataset.
