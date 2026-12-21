@@ -143,15 +143,15 @@ These recommendations are exploratory and should be supported by further market 
 
 ## Repository Contents
 
-- `Schemas.sql` – SQL database and table schema.
-- `Brewline_Coffee_Analysis.sql` – Complete SQL analysis covering sales, cities, products, customer behaviour, segmentation and satisfaction.
+- `Schemas.sql` – Database and table creation scripts.
+- `Brewline_Coffee_Analysis.sql` – Complete SQL analysis.
+- `Brewline Coffee Expansion Analysis.twb` – Tableau workbook.
+- `Dashboard Screenshots/` – Four Tableau dashboard screenshots.
 - `city.csv` – City dataset.
 - `customers.csv` – Customer dataset.
 - `products.csv` – Product dataset.
 - `sales.csv` – Sales dataset.
-- `Dashboard_Screenshots/` – Tableau dashboard screenshots.
-- `Brewline Coffee Expansion Analysis.twb` – Tableau workbook.
-
+  
 ## Conclusion
 
 This project demonstrates how SQL and Tableau can be used together to transform raw business data into meaningful insights.
