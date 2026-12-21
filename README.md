@@ -1,94 +1,162 @@
-<img width="1536" height="1024" alt="Brewline Coffee" src="https://github.com/user-attachments/assets/3319cbc1-e64e-4d41-96b2-6d8124fcc853" />
+# Brewline Coffee Expansion Analysis
 
-# Brewline Coffee Expansion Project
-SQL Analysis of Sales Performance and Market Expansion Opportunities in India
+## SQL & Tableau | Sales Performance, Customer Behaviour & Market Expansion Analysis
 
-# Objectives
-The goal of this project is to analyze the sales data of Brewline Coffee, a company that has been selling its products online since January 2023, and to recommend the top four major cities in India for opening new coffee shop locations based on consumer demand and sales performance.
+## Project Overview
 
-# Key Questions
-**1. Coffee Consumers Count**
+This project analyses Brewline Coffee's sales performance, product performance, customer behaviour, and city-level opportunities to support data-driven business and expansion decisions.
 
-How many people in each city are estimated to consume coffee, given that 25% of the population does?
+Using **MySQL** for data analysis and **Tableau** for data visualisation, I explored sales transactions, customer purchasing patterns, product satisfaction, and the performance of 14 cities.
 
-**2. Total Revenue from Coffee Sales**
+The analysis covers January 2023 to October 2024.
 
-What is the total revenue generated from coffee sales across all cities in the last quarter of 2023?
+## Business Objectives
 
-**3. Sales Count for Each Product**
+The project aims to:
 
-How many units of each coffee product have been sold?
+- Evaluate overall sales performance and revenue trends.
+- Identify high-performing cities and products.
+- Understand customer purchasing frequency and loyalty segments.
+- Examine customer satisfaction across cities and products.
+- Assess potential city expansion opportunities using available population, revenue, and estimated rent data.
+- Translate findings into practical business recommendations.
 
-**4. Average Sales Amount per City**
+## Tools & Technologies
 
-What is the average sales amount per customer in each city?
+- **MySQL:** Data exploration, cleaning checks, SQL queries, aggregations, and business analysis.
+- **Tableau:** Interactive dashboards, calculated fields, KPI visualisation, and exploratory analysis.
+- **Microsoft Excel / CSV:** Dataset handling and preparation.
 
-**5. City Population and Coffee Consumers**
+## Dataset
 
-Provide a list of cities along with their populations and estimated coffee consumers.
+The project uses four datasets:
 
-**6. Top Selling Products by City**
+| Dataset | Description |
+|---|---|
+| `sales.csv` | Sales transactions, dates, revenue, product and customer references, and ratings |
+| `customers.csv` | Customer information and city references |
+| `products.csv` | Product names and prices |
+| `city.csv` | City population, estimated rent, and city rankings |
 
-What are the top 3 selling products in each city based on sales volume?
+The sales dataset contains 10,388 transactions across 14 cities and 497 customers.
 
-**7. Customer Segmentation by City**
+## Analysis Performed
 
-How many unique customers are there in each city who have purchased coffee products?
+### 1. Sales Performance Analysis
+- Total revenue and transaction volume.
+- Average sale value.
+- Monthly revenue trends.
+- Revenue contribution by city.
 
-**8. Average Sale vs Rent**
+### 2. City Performance & Expansion Analysis
+- Revenue and customer distribution by city.
+- Customer penetration relative to city population.
+- Revenue per customer.
+- Revenue compared with estimated rent as an exploratory indicator.
 
-Find each city and their average sale per customer and avg rent per customer
+### 3. Product Performance Analysis
+- Top-performing products by revenue and sales volume.
+- Average customer ratings by product.
+- Percentage of low product ratings.
+- Relationship between product revenue and customer satisfaction.
 
-**9. Monthly Sales Growth**
+### 4. Customer Behaviour & Loyalty Analysis
+- Customer purchase frequency.
+- Customer segmentation based on transaction frequency.
+- Revenue contribution by customer segment.
+- Customer segment performance across cities.
+- New and returning customer activity over time.
 
-Sales growth rate: Calculate the percentage growth (or decline) in sales over different time periods (monthly) by each city.
+### 5. Customer Satisfaction Analysis
+- Average customer ratings by city.
+- Percentage of low-rated transactions by city.
+- Product-level satisfaction and low-rating patterns.
 
-**10. Market Potential Analysis**
+## Key Findings
 
-Identify top 3 city based on highest sales, return city name, total sale, total rent, total customers, estimated coffee consumer.
+### Overall Business Performance
 
-# Recommendations
-After analyzing the data, the recommended top four cities for new store openings are:
+- **Total Revenue:** 6,070,190
+- **Total Transactions:** 10,388
+- **Unique Customers:** 497
+- **Average Sale Value:** 584.35
+- **Average Customer Rating:** 3.99/5
 
-**City 1: Pune**
+### City Performance
 
-1. Highest total revenue.
+- Pune generated the highest revenue at 1,258,290.
+- The top five cities contributed approximately 76.2% of total revenue.
+- Pune recorded the highest revenue per customer.
+- Jaipur had the highest customer penetration relative to its population among the cities analysed.
 
-2. Highest average sale per customer.
+### Product Performance
 
-3. Average rent per customer is  very low.
+- Cold Brew Coffee Pack (6 Bottles) generated the highest product revenue at 1,193,400.
+- The top five products contributed approximately 53.5% of total revenue.
+- Caramel Syrup recorded the highest average rating of 4.20.
+- Ground Espresso Coffee had a relatively high proportion of low ratings and deserves further investigation.
 
+### Customer Behaviour
 
-**City 2: Chennai**
-	
-1. Second highest total revenue.
+- The Very Frequent segment contained 119 customers, approximately 23.9% of the customer base.
+- This segment contributed approximately 46.7% of total revenue.
+- Very Frequent customers were heavily concentrated in Pune, Chennai, and Bangalore.
 
-2. Second highest average sale per customer.
+### Customer Satisfaction
 
-3. Average rent per customer is at 407.
+- Chennai recorded the highest average city rating at 4.52.
+- Hyderabad recorded the lowest average rating at 3.39.
+- Approximately 25.5% of transactions received ratings of 3 or below.
 
+The unusually large differences in ratings between some cities should be validated before making operational decisions.
 
-**City 3:Delhi**
+## Tableau Dashboards
 
-1. Highest estimated coffee consumers at 7.7m.
+Four interactive dashboards were developed:
 
-2. Second highest total customers at 68.
+1. **Executive Sales Overview** – Revenue, transactions, customers, monthly trends, city contribution, and top products.
+2. **Customer Satisfaction Overview** – Average ratings and low-rating percentages across cities.
+3. **Product Performance Overview** – Product revenue, ratings, and customer satisfaction.
+4. **Customer Behaviour & Loyalty Overview** – Purchase frequency, customer segments, and revenue contribution.
 
-3. Average rent per customer is good at 330.
+[View all dashboard screenshots](Dashboard_Screenshots/)
 
+## Business Recommendations
 
-**City 4:Jaipur**
+Based on the findings:
 
-1. Highest total customer at 69.
+1. **Prioritise high-performing markets:** Investigate Pune, Chennai, and Bangalore further when evaluating expansion opportunities.
+2. **Strengthen customer loyalty:** Develop engagement strategies for frequent and very frequent customers, who contribute a substantial share of revenue.
+3. **Investigate product dissatisfaction:** Review products with relatively high low-rating percentages, particularly Ground Espresso Coffee.
+4. **Improve customer experience:** Investigate the differences in satisfaction across cities to identify potential service or product-quality issues.
+5. **Validate expansion economics:** Assess rent, operating expenses, demand, and other costs before making investment decisions.
 
-2. Lowest average rent per cost at 156.
+These recommendations are exploratory and should be supported by further market research and operational data.
 
-3. Average sale per customer is better at 11.6k.
+## Important Analytical Considerations
 
+- October 2024 contains only eight transactions and is treated as an incomplete month.
+- Customer segments are based on purchase frequency across the full dataset period.
+- Revenue-to-rent comparisons are exploratory indicators, not profit or return-on-investment calculations.
+- Customer penetration figures are descriptive ratios, not market-share estimates.
+- The dataset's customer acquisition and rating patterns should be validated before being interpreted as actual business trends.
 
+## Repository Contents
 
+- `Schemas.sql` – SQL database and table schema.
+- `Answers.sql` – SQL queries used for the analysis.
+- `city.csv` – City dataset.
+- `customers.csv` – Customer dataset.
+- `products.csv` – Product dataset.
+- `sales.csv` – Sales dataset.
+- `Dashboard_Screenshots/` – Tableau dashboard screenshots.
 
+## Conclusion
 
+This project demonstrates how SQL and Tableau can be used together to transform raw business data into meaningful insights.
 
+It strengthened my practical experience in SQL querying, data exploration, KPI analysis, customer segmentation, data visualisation, and communicating business findings.
 
+**Tools:** MySQL | Tableau | Excel
 
+**Project Author:** [Olamide Obadairo](https://github.com/vheeq22)
