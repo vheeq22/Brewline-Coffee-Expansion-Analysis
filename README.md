@@ -145,7 +145,7 @@ These recommendations are exploratory and should be supported by further market 
 
 - `Schemas.sql` – Database and table creation scripts.
 - `Brewline_Coffee_Analysis.sql` – Complete SQL analysis.
-- `Brewline Coffee Expansion Analysis.twb` – Tableau workbook.
+- `Brewline Coffee Expansion Analysis.twbx` – Packaged Tableau workbook.
 - `Dashboard Screenshots/` – Four Tableau dashboard screenshots.
 - `city.csv` – City dataset.
 - `customers.csv` – Customer dataset.
